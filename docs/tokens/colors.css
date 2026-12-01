@@ -1,0 +1,40 @@
+/* ==========================================================================
+   Lorena A. Barba Group — Color tokens
+   Two-color by intent: Barba Red + Ink on Paper, with a small neutral set.
+   Values are measured from lorenabarba.com, not eyeballed. Reference the
+   variables; never hardcode raw hex in component CSS.
+   ========================================================================== */
+
+:root {
+  /* --- Core palette (base values) --- */
+  --color-red:         #CE2406;  /* primary: mark, icons, links, active states */
+  --color-red-deep:    #A51D04;  /* hover / active / pressed */
+  --color-red-wash:    #FBEAE6;  /* optional pale background tint, use sparingly */
+  --color-ink:         #181712;  /* headings + body; a WARM near-black, not #000 */
+  --color-paper:       #FFFFFF;  /* page + card background */
+  --color-hairline:    #EAEBE6;  /* card borders, rules, dividers (warm light grey) */
+  --color-muted:       #787876;  /* meta text: dates, copyright, captions */
+  --color-muted-soft:  #B4B4B2;  /* faint dividers, disabled states */
+  --color-icon-hover:  #9C9C9A;  /* grey that icons transition to on hover */
+
+  /* --- Illustration accent (never UI, links, or text) --- */
+  --color-slate:       #546E7D;  /* the avatar's sketch-line blue */
+
+  /* --- Semantic aliases --- */
+  --text-default:      var(--color-ink);
+  --text-meta-color:   var(--color-muted);
+  --text-link:         var(--color-red);
+  --text-link-hover:   var(--color-red-deep);
+
+  --surface-page:      var(--color-paper);
+  --surface-card:      var(--color-paper);
+  --surface-tint:      var(--color-red-wash);
+  --surface-field:     var(--color-red);   /* playful register: red full field */
+
+  --border-hairline:   var(--color-hairline);
+  --border-strong:     var(--color-ink);
+
+  --accent:            var(--color-red);
+  --accent-hover:      var(--color-red-deep);
+  --on-accent:         var(--color-paper);  /* white label on red */
+}

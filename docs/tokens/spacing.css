@@ -1,0 +1,38 @@
+/* ==========================================================================
+   Lorena A. Barba Group — Spacing & surface tokens
+   4px base unit. Surfaces are flat: square corners, hairline borders,
+   no shadows. There is no shadow scale by design.
+   ========================================================================== */
+
+:root {
+  /* --- Spacing scale (4px base) --- */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* --- Surfaces --- */
+  --card-border:   1px solid var(--color-hairline);
+  --card-radius:   0;                  /* square corners, always */
+  --card-padding:  var(--space-6);     /* 24px */
+  --grid-gutter:   var(--space-6);     /* 24px between cards */
+
+  /* --- Radius scale (flat by design — radius stays 0) --- */
+  --radius-none: 0;
+
+  /* --- Borders --- */
+  --border-width: 1px;
+
+  /* --- No shadows. Flat surfaces only. --- */
+  --shadow-none: none;
+
+  /* --- Layout --- */
+  --page-gutter:        var(--space-8);   /* 32px desktop */
+  --page-gutter-mobile: var(--space-4);   /* 16px mobile */
+  --measure:            72ch;             /* long-form line length cap */
+  --content-max:        1180px;
+}

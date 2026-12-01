@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design system · Lorena A. Barba group</title>
+<meta name="description" content="Brand and design system for the Lorena A. Barba research group: colors, type, spacing, and components.">
+<link rel="icon" href="assets/LB_avatar.png">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top">
+<div class="wrap">
+<a class="wordmark" href="#top"><span class="name">Lorena A.</span> <span class="group">Barba group</span></a>
+<nav>
+<a class="nav-link" href="#brand">Brand</a>
+<a class="nav-link" href="#colors">Colors</a>
+<a class="nav-link" href="#type">Type</a>
+<a class="nav-link" href="#spacing">Spacing</a>
+<a class="nav-link" href="#components">Components</a>
+</nav>
+</div>
+</header>
+<main class="wrap" id="top">
+<section class="hero">
+<div>
+<span class="eyebrow" style="color:var(--color-red)">Design system</span>
+<h1>Editorial, restrained, two-color.</h1>
+<p>Serif-forward and strictly red and warm black on white. One spine with a tonal dial: a disciplined, serious default and a playful register that lets red become a field.</p>
+</div>
+<img src="assets/LB_avatar.png" alt="Lorena A. Barba portrait mark">
+</section>
+
+<section class="group" id="brand">
+<header><span class="n">01</span><h2>Brand</h2></header>
+<div class="grid">
+<figure class="spec wide"><div class="frame"><div class="portrait">
+<img src="assets/LB_avatar.png" alt="Portrait mark">
+<div><h3>The portrait mark</h3><p>Desaturated B&amp;W portrait, hand-drawn ink linework over hair and collar, on a flat Barba Red field, 1:1.</p>
+<ul class="rules"><li>Reserved for the personal / brand mark only</li><li>Ink for primary strokes; slate as a sparing accent</li><li>Field should be canonical <strong>#CE2406</strong></li><li>Never mix with plain content photos</li></ul></div>
+</div></div><figcaption><b>Portrait motif</b><span>B&amp;W + ink linework on a flat red field — the playful register's mark</span></figcaption></figure>
+<figure class="spec"><div class="frame"><div class="regs">
+<div class="reg"><span class="t">Serious · default</span><h3>Disciplined &amp; scholarly</h3><p>Ink on paper, red as a precise accent, hairline cards.</p></div>
+<div class="reg play"><span class="t">Playful · artsy</span><h3>Red as a full field</h3><p>Reserved for the portrait mark, headers, expressive slides.</p></div>
+</div></div><figcaption><b>Two registers</b><span>Serious (default): red as accent · Playful: red as full field</span></figcaption></figure>
+<figure class="spec"><div class="frame"><div class="states">
+<span class="lbl">Link · default</span><a href="#brand">Read the paper</a>
+<span class="lbl">Link · hover</span><span class="deep">Read the paper</span>
+<span class="lbl">Nav · default</span><span class="nav-link">Research</span>
+<span class="lbl">Nav · hover</span><span class="nav-link on">Research</span>
+</div></div><figcaption><b>Interactive states</b><span>Links underline + darken; icons grey; nav shifts ink→red</span></figcaption></figure>
+</div>
+</section>
+
+<section class="group" id="colors">
+<header><span class="n">02</span><h2>Colors</h2></header>
+<div class="grid">
+<figure class="spec"><div class="frame"><div class="sw">
+<div><div class="chip" style="background:var(--color-red)"></div><div class="k">Red</div><div class="h">#CE2406 · --color-red</div></div>
+<div><div class="chip" style="background:var(--color-red-deep)"></div><div class="k">Red deep</div><div class="h">#A51D04 · hover / active</div></div>
+<div><div class="chip" style="background:var(--color-red-wash)"></div><div class="k">Red wash</div><div class="h">#FBEAE6 · tint, sparing</div></div>
+</div></div><figcaption><b>Primary — Barba Red</b><span>The single accent: mark, links, icons, active states</span></figcaption></figure>
+<figure class="spec"><div class="frame"><div class="sw">
+<div><div class="chip" style="background:var(--color-ink)"></div><div class="k">Ink</div><div class="h">#181712 · warm, not #000</div></div>
+<div><div class="chip" style="background:var(--color-paper)"></div><div class="k">Paper</div><div class="h">#FFFFFF · page + card</div></div>
+</div></div><figcaption><b>Ink &amp; Paper</b><span>Warm near-black on white — every text + surface</span></figcaption></figure>
+<figure class="spec"><div class="frame"><div class="sw">
+<div><div class="chip" style="background:var(--color-hairline)"></div><div class="k">Hairline</div><div class="h">#EAEBE6 · borders</div></div>
+<div><div class="chip" style="background:var(--color-muted)"></div><div class="k">Muted</div><div class="h">#787876 · meta text</div></div>
+<div><div class="chip" style="background:var(--color-muted-soft)"></div><div class="k">Muted soft</div><div class="h">#B4B4B2 · disabled</div></div>
+<div><div class="chip" style="background:var(--color-icon-hover)"></div><div class="k">Icon hover</div><div class="h">#9C9C9A · icon grey</div></div>
+</div></div><figcaption><b>Neutrals</b><span>Hairlines, meta text, disabled, icon hover</span></figcaption></figure>
+<figure class="spec"><div class="frame"><div class="slate">
+<div class="chip"></div>
+<div><div class="sw"><div><div class="k" style="margin:0">Slate</div><div class="h">#546E7D · --color-slate</div></div></div><p>The avatar's sketch-line blue. Permitted only inside illustrations and diagrams — keeps the UI strictly two-color.</p></div>
+</div></div><figcaption><b>Illustration accent — Slate</b><span>Diagrams + illustration only; never UI, links, or text</span></figcaption></figure>
+</div>
+</section>
+
+<section class="group" id="type">
+<header><span class="n">03</span><h2>Type</h2></header>
+<div class="grid">
+<figure class="spec"><div class="frame"><div class="tstack">
+<div><span class="lbl">H1 · 40 / 700</span><h1>Code</h1></div>
+<div><span class="lbl">H2 · 28 / 700</span><h2>Our philosophy about sharing code</h2></div>
+<div><span class="lbl">H3 · 22 / 700</span><h3>Reproducible by default</h3></div>
+</div></div><figcaption><b>Headings — Merriweather</b><span>H1 40 · H2 28 · H3 22, all 700 ink</span></figcaption></figure>
+<figure class="spec"><div class="frame">
+<p style="margin:0">We share our code because <strong>reproducibility</strong> is a feature of good science, not an afterthought. The body face is Source Sans 3 at 18px, set on a 1.6 line-height and capped around 70–75 characters per line for a comfortable, editorial measure.</p>
+</div><figcaption><b>Body — Source Sans 3</b><span>18px / 1.6 with bold emphasis on a single key term</span></figcaption></figure>
+<figure class="spec"><div class="frame">
+<div class="wordmark" style="font-size:2.75rem"><span class="name">Lorena A.</span> <span class="group">Barba group</span></div>
+</div><figcaption><b>Wordmark</b><span>Merriweather: 'Lorena A.' 400 red + 'Barba group' 700 ink</span></figcaption></figure>
+<figure class="spec"><div class="frame">
+<span class="lbl">Eyebrow / nav · sans 14 / 700 / 0.08em caps</span>
+<div class="navrow"><span class="eyebrow">Research</span><span class="eyebrow">Code</span><span class="eyebrow">Publications</span><span class="eyebrow">Events</span></div>
+<span class="lbl">Meta · sans 14 / 400 / muted</span>
+<small class="meta">© 2026 Lorena A. Barba · Updated June 10, 2026</small>
+</div><figcaption><b>Eyebrow / Nav &amp; Meta</b><span>ALL-CAPS letter-spaced labels; muted meta text</span></figcaption></figure>
+</div>
+</section>
+
+<section class="group" id="spacing">
+<header><span class="n">04</span><h2>Spacing</h2></header>
+<div class="grid">
+<figure class="spec"><div class="frame"><div class="scale">
+<div class="u"><div class="b" style="width:4px;height:4px"></div><div class="px">4</div></div>
+<div class="u"><div class="b" style="width:8px;height:8px"></div><div class="px">8</div></div>
+<div class="u"><div class="b" style="width:12px;height:12px"></div><div class="px">12</div></div>
+<div class="u"><div class="b" style="width:16px;height:16px"></div><div class="px">16</div></div>
+<div class="u"><div class="b" style="width:24px;height:24px"></div><div class="px">24</div></div>
+<div class="u"><div class="b" style="width:32px;height:32px"></div><div class="px">32</div></div>
+<div class="u"><div class="b" style="width:48px;height:48px"></div><div class="px">48</div></div>
+<div class="u"><div class="b" style="width:64px;height:64px"></div><div class="px">64</div></div>
+</div></div><figcaption><b>Spacing scale</b><span>4px base unit — 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64</span></figcaption></figure>
+<figure class="spec"><div class="frame soft"><div class="card">
+<span class="eyebrow">Research</span><h3>Fast multipole methods</h3>
+<p>Equal-width cards of variable height. Flat surface, hairline border, square corners, no shadow.</p>
+<small class="meta">Card padding 24px · gutter 24px</small>
+</div></div><figcaption><b>Surfaces — flat card</b><span>White fill, 1px hairline, square corners, no shadow, 24px padding</span></figcaption></figure>
+</div>
+</section>
+
+<section class="group" id="components">
+<header><span class="n">05</span><h2>Components</h2></header>
+<div class="grid">
+<figure class="spec wide"><div class="frame"><div class="avs">
+<div><img src="assets/LB_avatar.png" alt="Avatar, square" width="150" height="150"><span class="lbl">Square · canonical</span></div>
+<div><img src="assets/LB_avatar.png" alt="Avatar, circle" width="88" height="88" style="border-radius:50%"><span class="lbl">Circle · compact</span></div>
+<div class="redfield"><img src="assets/LB_avatar.png" alt="" width="96" height="96"><div><span class="t">Playful register</span><h3>Red as a full field</h3></div></div>
+</div></div><figcaption><b>Brand — Avatar &amp; playful register</b><span>Square is canonical; circle for compact UI</span></figcaption></figure>
+<figure class="spec wide"><div class="frame">
+<span class="lbl">Button — variants</span>
+<div class="row"><button class="btn" type="button">Save changes</button><button class="btn sec" type="button">Cancel</button><button class="btn ghost" type="button">Learn more</button><button class="btn" type="button" disabled>Disabled</button></div>
+<span class="lbl" style="margin-top:20px">Button — sizes</span>
+<div class="row"><button class="btn sm" type="button">Small</button><button class="btn" type="button">Medium</button><button class="btn lg" type="button">Large</button></div>
+<span class="lbl" style="margin-top:20px">Badge / Tag / IconButton</span>
+<div class="row"><span class="badge">Research</span><span class="badge muted">Draft</span><span class="badge ink">v0.1</span><span class="tag">fluid dynamics</span><span class="tag on">Python</span>
+<button class="ibtn" type="button" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 1.5 5 1.5 5 1.5c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 8.5c0 3.5 3 5.5 6 5.5a4.8 4.8 0 0 0-1 3.5V22"></path></svg></button></div>
+</div><figcaption><b>Core — Button, Badge, Tag, IconButton</b><span>Flat, square, red for the single key action</span></figcaption></figure>
+<figure class="spec wide"><div class="frame"><div class="forms">
+<div class="stack">
+<div class="field"><label for="f-email">Email</label><input id="f-email" type="email" placeholder="you@example.org"><div class="hint">We never share your address.</div></div>
+<div class="field"><label for="f-search">Search publications</label><input id="f-search" type="search" placeholder="e.g. boundary element method"></div>
+</div>
+<div class="stack">
+<label class="check"><input type="checkbox" checked><span class="box"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="square"><path d="M4 12l5 5L20 6"></path></svg></span><span>Subscribe to the group newsletter</span></label>
+<label class="check"><input type="checkbox"><span class="box"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="square"><path d="M4 12l5 5L20 6"></path></svg></span><span>Include preprints in results</span></label>
+<label class="check dis"><input type="checkbox" disabled><span class="box"></span><span>Disabled option</span></label>
+</div>
+</div></div><figcaption><b>Forms — Input, Checkbox</b><span>Hairline fields; focus shifts the border to red, no glow</span></figcaption></figure>
+<figure class="spec wide"><div class="frame soft">
+<div class="bar"><span class="wordmark"><span class="name">Lorena A.</span> <span class="group">Barba group</span></span><nav><a class="nav-link" href="#components">Research</a><a class="nav-link" href="#components">Code</a><a class="nav-link" href="#components">Events</a></nav></div>
+<div class="cards">
+<div class="dcard"><span class="eyebrow">Research</span><h3>Fast multipole methods</h3><p>We develop fast algorithms that make large-scale simulation tractable on modern hardware.</p><small class="meta">Updated June 2026</small></div>
+<div class="dcard"><span class="eyebrow">Code</span><h3>PetIBM</h3><p>A toolbox implementing the immersed-boundary method on distributed-memory architectures.</p><small class="meta">Open source · BSD-3</small></div>
+</div>
+</div><figcaption><b>Layout — Card, Wordmark, Eyebrow</b><span>Header lockup with ink nav; interactive cards take a red border on hover</span></figcaption></figure>
+</div>
+<footer class="foot"><small class="meta">© 2026 Lorena A. Barba group</small><small class="meta">Merriweather + Source Sans 3 · SIL OFL</small></footer>
+</section>
+</main>
+</body>
+</html>

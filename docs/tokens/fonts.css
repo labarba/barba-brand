@@ -1,0 +1,11 @@
+/* ==========================================================================
+   Lorena A. Barba Group — Webfonts
+   Merriweather (serif, display + headings) and Source Sans 3 (sans, body + UI).
+   Both are SIL OFL (libre), consistent with the group's open-source values.
+
+   Loaded from Google Fonts. To fully self-host, drop the .woff2 binaries into
+   tokens/fonts/ and replace the @import below with local @font-face rules
+   pointing at them — the variable names downstream will not change.
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap');
